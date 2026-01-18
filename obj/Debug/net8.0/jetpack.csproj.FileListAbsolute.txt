@@ -1,0 +1,12 @@
+C:\Users\User\vscode\Main\c#\jetpack\bin\Debug\net8.0\jetpack.deps.json
+C:\Users\User\vscode\Main\c#\jetpack\bin\Debug\net8.0\jetpack.dll
+C:\Users\User\vscode\Main\c#\jetpack\bin\Debug\net8.0\jetpack.pdb
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.csproj.AssemblyReference.cache
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.AssemblyInfoInputs.cache
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.AssemblyInfo.cs
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.csproj.CoreCompileInputs.cache
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.dll
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\refint\jetpack.dll
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\jetpack.pdb
+C:\Users\User\vscode\Main\c#\jetpack\obj\Debug\net8.0\ref\jetpack.dll
